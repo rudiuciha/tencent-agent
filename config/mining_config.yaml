@@ -1,0 +1,36 @@
+# Mining Configuration
+# Parameters for PoW mining operations
+
+pow_miner:
+  # Target difficulty (number of leading hex zeros required)
+  difficulty_target: 4
+  
+  # Number of nonces to test per batch
+  batch_size: 100_000
+  
+  # Report progress every N attempts
+  report_interval: 10_000
+  
+  # Maximum gas price for submission (gwei)
+  max_gas_price_gwei: 50.0
+
+# Supported chains for mining
+supported_chains:
+  ethereum:
+    chain_id: 1
+    rpc: "https://eth.llamarpc.com"
+    block_reward_eth: 0.0
+  base:
+    chain_id: 8453
+    rpc: "https://mainnet.base.org"
+    block_reward_eth: 0.0
+  arbitrum:
+    chain_id: 42161
+    rpc: "https://arb1.arbitrum.io/rpc"
+    block_reward_eth: 0.0
+
+# PoMI mining config
+pomi_miner:
+  chain: "nara"
+  boost_credits_enabled: true
+  daily_tweet_enabled: true

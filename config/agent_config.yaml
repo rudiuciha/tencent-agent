@@ -1,0 +1,63 @@
+# Tencent Agent — Configuration
+# Copy to agent_config.yaml and customize
+
+agent:
+  name: "Tencent Agent"
+  version: "1.0.0"
+  log_level: "INFO"
+
+# LLM Configuration
+llm:
+  primary:
+    provider: "custom:mimo"
+    model: "xiaomimimo/mimo-v2.5"
+    base_url: "https://api.xiaomimimo.com/v1"
+  fallback:
+    provider: "openrouter"
+    model: "openrouter/free"
+
+# Wallet Configuration
+wallet:
+  main:
+    address: "0x31A3d773EEDf0CEf8e0fd1Af63533E5958b86b35"
+    chain_id: 1
+  batch:
+    count: 10
+    prefix: "tuyul"
+
+# Mining Configuration
+mining:
+  pow:
+    enabled: true
+    difficulty_target: 4
+    batch_size: 100000
+    max_gas_gwei: 50.0
+  pomi:
+    enabled: true
+    chain: "nara"
+
+# Monitoring Configuration
+monitoring:
+  tx_monitor:
+    enabled: true
+    interval_seconds: 120
+    wallet: "0x31A3d773EEDf0CEf8e0fd1Af63533E5958b86b35"
+  alerts:
+    telegram_enabled: true
+    whale_threshold_eth: 10.0
+    gas_threshold_gwei: 50.0
+
+# Chains
+chains:
+  ethereum:
+    chain_id: 1
+    rpc: "https://eth.llamarpc.com"
+    blockscout: "https://eth.blockscout.com/api/v2"
+  base:
+    chain_id: 8453
+    rpc: "https://mainnet.base.org"
+    blockscout: "https://base.blockscout.com/api/v2"
+  arbitrum:
+    chain_id: 42161
+    rpc: "https://arb1.arbitrum.io/rpc"
+    blockscout: "https://arbitrum.blockscout.com/api/v2"

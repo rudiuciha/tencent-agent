@@ -1,0 +1,25 @@
+# Environment
+.env
+*.env
+wallets/
+credentials/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# State files
+/tmp/
+*.state
+*.stats
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

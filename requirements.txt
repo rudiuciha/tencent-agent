@@ -1,0 +1,15 @@
+# Core
+web3>=6.0.0
+eth-account>=0.10.0
+eth-abi>=4.0.0
+eth-utils>=2.3.0
+
+# HTTP
+requests>=2.31.0
+
+# Crypto
+pycryptodome>=3.19.0
+
+# Utils
+pyyaml>=6.0
+python-dotenv>=1.0.0
